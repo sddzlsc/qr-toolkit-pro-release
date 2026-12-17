@@ -1,0 +1,7 @@
+title: QR Toolkit Pro
+description: Offline QR & Barcode Toolkit
+theme: jekyll-theme-cayman
+show_downloads: false
+github:
+  repository_url: https://github.com/sddzlsc/qr-toolkit-pro-release
+  is_project_page: true
